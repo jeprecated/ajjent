@@ -148,6 +148,6 @@ in {
     xdg.configFile."ajj/config.yaml".source = yaml.generate "ajj-config.yaml" cfg.settings;
 
     programs.bash.initExtra = lib.mkIf cfg.shellIntegration.enable shellWrapper;
-    programs.zsh.initExtra = lib.mkIf cfg.shellIntegration.enable shellWrapper;
+    programs.zsh.initContent = lib.mkIf cfg.shellIntegration.enable shellWrapper;
   };
 }
